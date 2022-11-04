@@ -8,3 +8,5 @@ SuPepMem has been developed by the [Computational Biophysical Chemistry group](h
 So far, simulations of different ETPs (Endogenous Therapeutic Peptides) interacting with different membrane models are available in the database (Fig.1).
 
 ![WhatsApp Image 2022-11-04 at 10 37 37](https://user-images.githubusercontent.com/117435891/199941999-b060842a-9131-4d8c-b3f5-2d8bd43151fc.jpeg)
+Figure 1: Frame of one of the simulations showing the interaction of an ETP with one of the membrane models.
+
