@@ -1,0 +1,7 @@
+- Peptide lateral displacement
+- Peptide rotational displacement 
+- Peptide Displacement Fingerprint (PepDF)
+- Tilt angle
+- Hydrophobic dipolar moment
+- Electrostatic dipolar moment
+- Roll
